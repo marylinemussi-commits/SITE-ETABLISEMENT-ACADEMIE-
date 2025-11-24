@@ -54,6 +54,18 @@ header {
     margin-bottom: 3rem;
 }
 
+.header-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
 header h1 {
     color: var(--gray-900);
     font-size: 2.25rem;
@@ -311,6 +323,11 @@ footer p {
     header {
         padding: 2rem 0;
         margin-bottom: 2rem;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
     }
 
     header h1 {
